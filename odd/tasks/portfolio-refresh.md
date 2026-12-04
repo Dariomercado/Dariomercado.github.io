@@ -83,5 +83,12 @@ Verificación: `GET /salud` 200 y `POST /auth/sesion` 400 (validación) tanto di
 - Nota de procedimiento: para la captura completa se appendió temporalmente `section{min-height:auto}` al CSS local (las secciones son `100vh` y a ventana alta se expanden, impidiendo una foto del flujo completo). Se revirtió antes de commitear; `git status` del CSS quedó limpio.
 - **Pulido opcional pendiente**: la grilla de `.about .row` renderiza los tres bloques como 2 + 1, dejando un hueco bajo la segunda columna. Se arregla con `display:grid; grid-template-columns: repeat(3, 1fr)`, pero no se tocó porque el usuario ya había aprobado el aspecto.
 
+**L12** — Aplicado el grid de tres columnas (a pedido del usuario).
+- La regla era `display:flex` con `flex: 1 1 48rem` y `flex-wrap`: en un contenedor de ~1040px entraban dos bloques de 480px y el tercero caía a la fila siguiente, que era el hueco reportado.
+- Se pasó a `display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items:start; gap:1rem 3rem`. Se usa `minmax(0,1fr)` y no `1fr` para que un `h3` largo sin espacios no pueda empujar la columna.
+- Se quitó `padding-left: 6rem` del `.info`: estaba calibrado para dos columnas y en tres se comía 180px del ancho útil. Queda `padding: 2rem 1rem`.
+- **No había ninguna regla responsive para `.about .row`**, así que se agregaron dos: 2 columnas por debajo de 991px (donde el sidebar colapsa y `body` pierde el `padding-left: 35rem`) y 1 columna por debajo de 768px. Sin esas quiebras, tres columnas a 700px quedaban ilegibles.
+- Verificado con capturas headless a 1600px y a 950px: a 1600 los nueve datos quedan en tres columnas parejas sin desborde; a 950 quiebra a dos y el sidebar pasa a hamburguesa. El override `section{min-height:auto}` de QA se revirtió antes de commitear (verificado con `grep`).
+
 
 
