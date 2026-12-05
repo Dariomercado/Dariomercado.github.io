@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Dario Mercado — Desarrollador Full Stack — CV</title>
+<style>
+  @page { size: A4; margin: 9mm 11mm 8mm 11mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 8.7pt; line-height: 1.27; color: #1c2430;
+  }
+  header { text-align: center; margin-bottom: 5pt; }
+  h1 { font-size: 17pt; letter-spacing: 0.5pt; color: #12314f; }
+  .title { font-size: 11.5pt; font-weight: 600; color: #2a628f; margin-top: 1pt; }
+  .contact {
+    margin-top: 3pt; font-size: 8.6pt; color: #3d4a5a;
+  }
+  .contact a { color: #2a628f; text-decoration: none; }
+  .contact .sep { color: #9aa7b5; padding: 0 3pt; }
+  section { margin-top: 4.5pt; }
+  h2 {
+    font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1pt;
+    color: #12314f; border-bottom: 1.2pt solid #2a628f; padding-bottom: 1pt; margin-bottom: 2.5pt;
+  }
+  p.summary { text-align: justify; color: #24303e; }
+  .skills p { margin: 2pt 0; }
+  .skills strong { color: #12314f; font-weight: 600; }
+  .job { margin-bottom: 5pt; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head h3 { font-size: 10.5pt; color: #12314f; }
+  .job-head .when { font-size: 9pt; color: #5b6875; white-space: nowrap; }
+  .job .where { font-size: 9pt; color: #2a628f; font-style: italic; margin-bottom: 2pt; }
+  ul { list-style: none; margin: 2pt 0 0 0; }
+  ul li { padding-left: 10pt; position: relative; margin-bottom: 1pt; }
+  ul li::before { content: "▪"; position: absolute; left: 0; color: #2a628f; font-size: 8pt; }
+  .project { margin-bottom: 4pt; }
+  .project-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .project-head h3 { font-size: 10pt; color: #12314f; }
+  .project-head .stack { font-size: 8.4pt; color: #2a628f; font-style: italic; }
+  .project .links { font-size: 8.2pt; color: #3d4a5a; }
+  .project .links a { color: #2a628f; text-decoration: none; }
+  .plain { font-size: 9pt; color: #24303e; }
+  .two-col { display: flex; gap: 18pt; }
+  .two-col > div { flex: 1; }
+  footer { margin-top: 8pt; text-align: center; }
+  footer p { text-align: center; color: #24303e; font-size: 9pt; }
+  a { text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>DARIO MERCADO</h1>
+  <div class="title">Desarrollador Full Stack</div>
+  <div class="contact">
+    Oberá, Misiones, Argentina · Remoto disponible
+    <span class="sep">|</span> <a href="mailto:darioezequielm11@gmail.com">darioezequielm11@gmail.com</a>
+    <span class="sep">|</span> +54 9 3755 39-0565
+  </div>
+  <div class="contact">
+    <a href="https://www.linkedin.com/in/dar%C3%ADo-mercado-497512219/">linkedin.com/in/darío-mercado</a>
+    <span class="sep">|</span> <a href="https://github.com/Dariomercado">github.com/Dariomercado</a>
+    <span class="sep">|</span> <a href="https://dario-dev-portfolio.netlify.app/">dario-dev-portfolio.netlify.app</a>
+  </div>
+</header>
+
+<section>
+  <h2>Resumen profesional</h2>
+  <p class="summary">
+    Desarrollador full stack especializado en sistemas de gestión y aplicaciones web con foco en los datos:
+    concurrencia, transacciones, dinero y reportes. Construyo proyectos de código a medida con
+    TypeScript, React/Next.js, Node.js y PostgreSQL (también Python/Django y Prisma), y los entrego
+    con tests, documentación e integración de pagos. Complemento el producto con e-commerce y CMS
+    (Shopify, Tiendanube, WordPress) para clientes reales, y aplico agentes de IA en mi flujo de trabajo
+    (Codex, Claude Code, Gentle Shell) y dentro de los productos: un asistente que responde consultas de
+    ventas en lenguaje natural por la API pública ya está en producción.
+  </p>
+</section>
+
+<section class="skills">
+  <h2>Habilidades técnicas</h2>
+  <p><strong>Lenguajes:</strong> TypeScript, JavaScript, Python</p>
+  <p><strong>Frontend:</strong> React, Next.js, HTML5, CSS3, diseño responsive</p>
+  <p><strong>Backend:</strong> Node.js, Express, Fastify, Django / Django REST Framework, APIs REST</p>
+  <p><strong>Bases de datos:</strong> PostgreSQL, MongoDB, MySQL, SQL directo, IndexedDB</p>
+  <p><strong>Modelado y calidad de datos:</strong> Prisma (ORM), invariantes de concurrencia, dinero en enteros (centavos), writes idempotentes</p>
+  <p><strong>Testing:</strong> Vitest (tests unitarios), Playwright (tests end-to-end)</p>
+  <p><strong>DevOps y pagos:</strong> Docker, Git/GitHub, Vercel, Netlify; Mercado Pago (checkout, webhooks idempotentes)</p>
+  <p><strong>CMS y e-commerce:</strong> WordPress (themes, Elementor), Shopify (personalización de tema Dawn), Tiendanube, PrestaShop</p>
+  <p><strong>IA aplicada:</strong> agentes de código en el workflow (Codex, Claude Code, Gentle Shell) y features con IA en productos (consultas en lenguaje natural vía API pública)</p>
+</section>
+
+<section>
+  <h2>Proyectos destacados</h2>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>Caja e Inventario — punto de venta con control de stock</h3>
+      <span class="stack">Next.js · Prisma · PostgreSQL</span>
+    </div>
+    <ul>
+      <li>El stock no puede quedar negativo ni con dos ventas simultáneas del último ítem: control real de concurrencia.</li>
+      <li>El dinero se guarda en centavos enteros y el precio se congela en cada línea de venta; reportes por día y cierre de caja.</li>
+      <li>Asistente con IA que responde consultas de ventas en lenguaje natural a través de la API pública — en producción.</li>
+    </ul>
+    <div class="links">Demo: <a href="https://caja-inventario-sage.vercel.app">caja-inventario-sage.vercel.app</a> · Código: <a href="https://github.com/Dariomercado/caja-inventario">github.com/Dariomercado/caja-inventario</a></div>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>AlToke — punto de venta offline para kioscos</h3>
+      <span class="stack">React · Fastify · PostgreSQL · IndexedDB (monorepo)</span>
+    </div>
+    <ul>
+      <li>Sigue cobrando sin internet: cada venta y cierre de turno es un evento en un libro append-only en IndexedDB.</li>
+      <li>Cobra en efectivo o QR, calcula vuelto, imprime ticket térmico de 80&nbsp;mm y cierra turno por denominación de billetes y monedas.</li>
+    </ul>
+    <div class="links">Código: <a href="https://github.com/Dariomercado/altoke-pos">github.com/Dariomercado/altoke-pos</a></div>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>Atelier de Bordado — tienda con aula privada y pagos</h3>
+      <span class="stack">Next.js · Prisma · Auth.js · Mercado Pago</span>
+    </div>
+    <ul>
+      <li>Compra como invitado: Mercado Pago cobra, el webhook de fulfillment otorga el acceso y el comprador activa su cuenta por email.</li>
+      <li>El acceso nunca depende del redirect del navegador y los pagos duplicados no duplican inscripciones (webhooks idempotentes).</li>
+    </ul>
+    <div class="links">Demo: <a href="https://curso-de-bordados-dario-mercados-projects-1872c674.vercel.app">curso-de-bordados-dario-mercados-projects-1872c674.vercel.app</a> · Código: <a href="https://github.com/Dariomercado/curso-de-bordados">github.com/Dariomercado/curso-de-bordados</a></div>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>Blog Django — blog full-stack con autenticación sin contraseñas</h3>
+      <span class="stack">Django REST Framework · Next.js 15 · Celery · S3</span>
+    </div>
+    <ul>
+      <li>Sign-in con email + código y verificación TOTP, con JWT y throttle anti fuerza bruta.</li>
+      <li>Media por subida prefirmada a storage compatible con S3; Celery corre las agregaciones diarias de métricas.</li>
+    </ul>
+    <div class="links">Demo: <a href="https://blog-dariodev.vercel.app">blog-dariodev.vercel.app</a> · Código: <a href="https://github.com/Dariomercado/Django_Rest_Framework_Auth_Blog">github.com/Dariomercado/Django_Rest_Framework_Auth_Blog</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>Experiencia</h2>
+  <div class="job">
+    <div class="job-head">
+      <h3>Desarrollador Web Freelance</h3>
+      <span class="when">2023 — Actualidad</span>
+    </div>
+    <div class="where">Clientes propios · Remoto</div>
+    <ul>
+      <li>Diseño y desarrollé sitios corporativos y landings para clientes reales de sectores industriales (Coldflex, Bicables, Arflex), con foco en comunicar servicios técnicos y canales de venta.</li>
+      <li>Customización de tiendas e-commerce: personalización del tema Dawn en Shopify (Dermoe) y modificación de templates con HTML/CSS en Tiendanube (Arflex).</li>
+      <li>Implementación y personalización sobre WordPress (Elementor, themes): CTAs, popups, navegación interna, SEO on-page y optimización de rendimiento.</li>
+      <li>Interfaz directa con clientes: relevamiento de requerimientos, entrega por hitos y ajustes según feedback del negocio.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="two-col">
+    <div>
+      <h2>Formación</h2>
+      <p class="plain">Formación autodidacta en desarrollo web, complementada con cursos y práctica continua en proyectos reales. Aprendizaje constante vía documentación oficial y proyectos open source.</p>
+    </div>
+    <div>
+      <h2>Idiomas</h2>
+      <p class="plain">Español: nativo<br>Inglés: básico (lectura técnica con apoyo de traducción)</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
